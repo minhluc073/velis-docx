@@ -16,6 +16,7 @@ body {
     color: var(--ov-text);
     background-color: var(--ov-bg);
     -webkit-font-smoothing: antialiased;
+    font-weight: 500;
 }
 
 a { color: var(--ov-link); }
