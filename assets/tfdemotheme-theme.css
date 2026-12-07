@@ -136,14 +136,14 @@ header {
         padding: 20px 72px 20px 24px;
     }
     .engo-faq-trigger::before,
-    .engo-faq-trigger::after { background: var(--ov-pink); }
+    .engo-faq-trigger::after { background: var(--ov-navy); }
     .content-visible .engo-faq-trigger {
         background: var(--ov-navy);
         color: #fff;
         margin-bottom: 25px;
     }
     .content-visible .engo-faq-trigger::before,
-    .content-visible .engo-faq-trigger::after { background: var(--ov-pink); }
+    .content-visible .engo-faq-trigger::after { background: #fff; }
     .content-visible .engo-faq-trigger { text-transform: uppercase; letter-spacing: 0.05em; }
 }
 
@@ -159,6 +159,9 @@ header {
     font-size: 26px;
     padding-bottom: 8px;
     border-bottom: 2px solid var(--ov-bg-2);
+}
+.engo-faq-content h4{
+    font-size: 22px;
 }
 .engo-faq-content img {
     max-width: 100%;
